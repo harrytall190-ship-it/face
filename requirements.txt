@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+mediapipe
+opencv-python-headless
+groq
+ragie
+python-dotenv
+python-multipart
+streamlit
+deepface
+dlib
+numpy
